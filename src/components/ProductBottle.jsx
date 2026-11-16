@@ -13,7 +13,7 @@ export default function ProductBottle({ size = '5l', className = '', style = {} 
   return (
     <img
       src={imgSrc}
-      alt={`Nutrigold ${size.toUpperCase()} Pure Refined Soya Oil`}
+      alt={`Nutrigold ${size.toUpperCase()} Pure Refined Cooking Oil`}
       className={`object-contain transition-transform duration-300 ${className}`}
       style={style}
     />

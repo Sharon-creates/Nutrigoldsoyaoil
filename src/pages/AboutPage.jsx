@@ -1,6 +1,6 @@
 import React from 'react';
 import { useApp } from '../context/AppContext';
-import { ShieldCheck, Heart, Award, ArrowRight, CheckCircle2, Sparkles, Truck, Factory } from 'lucide-react';
+import { ShieldCheck, Heart, Award, ArrowRight, CheckCircle2, Truck, Factory } from 'lucide-react';
 
 export default function AboutPage() {
   const { navigate } = useApp();
@@ -14,7 +14,7 @@ export default function AboutPage() {
           <Award className="w-4 h-4 text-gold-dark" /> Our Story & Commitment
         </span>
         <h1 className="font-display font-extrabold text-4xl sm:text-5xl text-charcoal tracking-tight">
-          Crafting Nigeria's Purest Cold-Pressed Soya Oil
+          Crafting Nigeria's Purest Cold-Pressed Cooking Oil
         </h1>
         <p className="text-warm text-base sm:text-lg leading-relaxed">
           Nutrigold was founded with a single mission: to provide Nigerian families, chefs, and food creators with pure, nutrient-rich cooking oil that honors true flavor and promotes long-term heart health.
@@ -38,7 +38,7 @@ export default function AboutPage() {
             <div className="flex items-start gap-3">
               <CheckCircle2 className="w-5 h-5 text-green flex-shrink-0 mt-0.5" />
               <div>
-                <h4 className="font-display font-bold text-sm text-charcoal">100% Non-GMO Soya Beans</h4>
+                <h4 className="font-display font-bold text-sm text-charcoal">100% Non-GMO Selected Seeds</h4>
                 <p className="text-xs text-warm">Sourced directly from verified local Nigerian farmers.</p>
               </div>
             </div>
@@ -64,7 +64,7 @@ export default function AboutPage() {
         <div className="relative rounded-2xl overflow-hidden bg-ivory p-4 border border-border">
           <img
             src="/assets/about-splash.jpg"
-            alt="Nutrigold Pure Soya Oil Extraction"
+            alt="Nutrigold Pure Cooking Oil Extraction"
             className="w-full h-[450px] object-cover rounded-xl shadow-md"
           />
         </div>
@@ -81,7 +81,7 @@ export default function AboutPage() {
           <div className="bg-white p-6 rounded-3xl border border-border space-y-3">
             <span className="w-9 h-9 rounded-full bg-gold text-charcoal font-display font-extrabold text-sm flex items-center justify-center">1</span>
             <h3 className="font-display font-bold text-lg text-charcoal">Seed Selection</h3>
-            <p className="text-warm text-xs leading-relaxed">Top-tier soya beans are double-cleaned and air-sorted to remove impurities.</p>
+            <p className="text-warm text-xs leading-relaxed">Top-tier selected seeds are double-cleaned and air-sorted to remove impurities.</p>
           </div>
 
           <div className="bg-white p-6 rounded-3xl border border-border space-y-3">
@@ -115,7 +115,7 @@ export default function AboutPage() {
             onClick={() => navigate('products')}
             className="px-8 py-3.5 btn-primary text-sm inline-flex items-center gap-2"
           >
-            <span>Order Soya Oil Now</span>
+            <span>Order Cooking Oil Now</span>
             <ArrowRight className="w-4 h-4" />
           </button>
         </div>

@@ -23,7 +23,7 @@ export default function Footer() {
               />
             </div>
             <p className="text-white/70 text-sm leading-relaxed -mt-1">
-              Nigeria's trusted 100% pure cold-pressed soya oil. Crafted for household cooking, frying, baking, and commercial food production with zero cholesterol.
+              Nigeria's trusted 100% pure cold-pressed cooking oil. Crafted for household cooking, frying, baking, and commercial food production with zero cholesterol.
             </p>
 
             {/* Social Links */}
@@ -112,7 +112,7 @@ export default function Footer() {
               <li className="flex items-start gap-3">
                 <MapPin className="w-4 h-4 text-gold flex-shrink-0 mt-0.5" />
                 <span className="text-sm text-white/70 leading-snug">
-                  13, Goldrim Plaza, Ogba, Lagos
+                  13, Goldrim Plaza Block b, Ogba, Lagos State
                 </span>
               </li>
               <li className="flex items-center gap-3">

@@ -2,7 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { useApp } from '../context/AppContext';
 import { NUTRIGOLD_RECIPES } from '../data/recipes';
 import { searchMealDbRecipes } from '../services/recipeApi';
-import { ChefHat, Clock, Search, ArrowRight, Sparkles, Award, Globe, Loader2 } from 'lucide-react';
+import { ChefHat, Clock, Search, ArrowRight, Award, Globe, Loader2 } from 'lucide-react';
 
 export default function RecipesPage() {
   const { setSelectedRecipe, navigate } = useApp();
@@ -55,20 +55,20 @@ export default function RecipesPage() {
 
   // Filter local Nutrigold Nigerian recipes
   const filteredLocalRecipes = NUTRIGOLD_RECIPES.filter(recipe => {
-    const matchesCategory = activeCategory === 'all' || 
-                            activeCategory === 'nigerian' || 
-                            recipe.category === activeCategory || 
-                            recipe.mealType === activeCategory;
-    const matchesSearch = searchQuery.trim() === '' || 
-                          recipe.title.toLowerCase().includes(searchQuery.toLowerCase()) ||
-                          recipe.description.toLowerCase().includes(searchQuery.toLowerCase());
+    const matchesCategory = activeCategory === 'all' ||
+      activeCategory === 'nigerian' ||
+      recipe.category === activeCategory ||
+      recipe.mealType === activeCategory;
+    const matchesSearch = searchQuery.trim() === '' ||
+      recipe.title.toLowerCase().includes(searchQuery.toLowerCase()) ||
+      recipe.description.toLowerCase().includes(searchQuery.toLowerCase());
     return matchesCategory && matchesSearch;
   });
 
   // Filter API recipes
   const filteredApiRecipes = (activeCategory === 'nigerian' ? [] : apiRecipes).filter(recipe => {
     const matchesSearch = searchQuery.trim() === '' ||
-                          recipe.title.toLowerCase().includes(searchQuery.toLowerCase());
+      recipe.title.toLowerCase().includes(searchQuery.toLowerCase());
     return matchesSearch;
   });
 
@@ -77,7 +77,7 @@ export default function RecipesPage() {
 
   return (
     <div className="pt-24 sm:pt-28 pb-16 sm:pb-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8 sm:space-y-12">
-      
+
       {/* Top Navigation Bar with Back Button */}
       <div className="flex items-center justify-between">
         <button
@@ -99,7 +99,7 @@ export default function RecipesPage() {
           Nigerian & International Recipes
         </h1>
         <p className="text-warm text-sm sm:text-base leading-relaxed px-2">
-          Master authentic Nigerian delicacies and global favorites with step-by-step cooking guides, exact ingredient measurements, and recommended Nutrigold Soya Oil sizes.
+          Master authentic Nigerian delicacies and global favorites with step-by-step cooking guides, exact ingredient measurements, and recommended Nutrigold Cooking Oil sizes.
         </p>
       </div>
 
@@ -112,11 +112,10 @@ export default function RecipesPage() {
               onClick={() => {
                 setActiveCategory(cat.id);
               }}
-              className={`px-5 py-2 rounded-full font-display font-bold text-xs transition-all whitespace-nowrap ${
-                activeCategory === cat.id
+              className={`px-5 py-2 rounded-full font-display font-bold text-xs transition-all whitespace-nowrap ${activeCategory === cat.id
                   ? 'bg-charcoal text-cream shadow-md scale-105'
                   : 'bg-cream text-charcoal hover:bg-gold/20'
-              }`}
+                }`}
             >
               {cat.label} {cat.id === 'nigerian' && `(${NUTRIGOLD_RECIPES.length})`}
             </button>

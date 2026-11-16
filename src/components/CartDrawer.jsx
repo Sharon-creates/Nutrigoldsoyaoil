@@ -59,7 +59,7 @@ export default function CartDrawer() {
                 </div>
                 <h3 className="font-display font-bold text-lg text-charcoal">Your cart is empty</h3>
                 <p className="text-sm text-warm max-w-xs mx-auto">
-                  Explore our pure cold-pressed soya oil bottles and jerry cans.
+                  Explore our pure cold-pressed cooking oil bottles and jerry cans.
                 </p>
                 <button
                   onClick={() => {

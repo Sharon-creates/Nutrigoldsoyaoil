@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { useApp } from '../context/AppContext';
-import { ShoppingBag, Menu, X, Sparkles, ChevronRight } from 'lucide-react';
+import { ShoppingBag, Menu, X, ChevronRight } from 'lucide-react';
 
 import NutrigoldLogo from './NutrigoldLogo';
 
@@ -123,8 +123,7 @@ export default function Navbar() {
                 }}
                 className="w-full py-3 btn-primary flex items-center justify-center gap-2"
               >
-                <Sparkles className="w-4 h-4" />
-                Shop Nutrigold Soya Oil
+                <span>Shop Nutrigold Cooking Oil</span>
               </button>
             </div>
           </div>

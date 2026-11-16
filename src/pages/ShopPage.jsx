@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { PRODUCTS } from '../data/products';
 import ProductCard from '../components/ProductCard';
-import { Search, Filter, ShieldCheck, Sparkles } from 'lucide-react';
+import { Search, Filter, ShieldCheck } from 'lucide-react';
 
 export default function ShopPage() {
   const [filterCategory, setFilterCategory] = useState('all');
@@ -20,10 +20,10 @@ export default function ShopPage() {
       {/* Page Header */}
       <div className="text-center max-w-3xl mx-auto space-y-4">
         <span className="text-xs font-bold text-amber uppercase tracking-widest bg-gold/20 px-3.5 py-1.5 rounded-full inline-flex items-center gap-1.5">
-          <Sparkles className="w-3.5 h-3.5 text-gold-dark" /> Factory Direct Purity
+          Factory Direct Purity
         </span>
         <h1 className="font-display font-extrabold text-4xl sm:text-5xl text-charcoal tracking-tight">
-          Shop Nutrigold Soya Oil
+          Shop Nutrigold Cooking Oil
         </h1>
         <p className="text-warm text-base leading-relaxed">
           From compact 1L bottles for singles to 25L commercial jerry cans for restaurants. Sealed fresh and delivered to your doorstep.

@@ -63,8 +63,8 @@ export default function ContactPage() {
                 <div>
                   <h4 className="font-bold text-xs uppercase text-warm mb-0.5">Lagos Branch</h4>
                   <p className="font-semibold text-charcoal leading-relaxed">
-                    6, Goldrim Plaza, Off Yayabator Road<br />
-                    by Ajayi Junction, Ogba, Lagos State
+                    13, Goldrim Plaza Block b,<br />
+                    Ogba, Lagos State
                   </p>
                 </div>
               </div>
@@ -73,9 +73,9 @@ export default function ContactPage() {
               <div className="flex items-start gap-4 p-4 rounded-2xl bg-cream border border-border/50">
                 <Phone className="w-5 h-5 text-gold-dark flex-shrink-0 mt-0.5" />
                 <div>
-                  <h4 className="font-bold text-xs uppercase text-warm mb-0.5">Phone</h4>
-                  <a href="tel:08079248456" className="font-semibold text-charcoal hover:text-amber transition-colors">
-                    08079248456
+                  <h4 className="font-bold text-xs uppercase text-warm mb-0.5">Phone / Customer Care</h4>
+                  <a href="tel:08123453429" className="font-semibold text-charcoal hover:text-amber transition-colors">
+                    08123453429
                   </a>
                   <p className="text-xs text-warm mt-0.5">Mon – Sat: 8:00 AM – 6:00 PM</p>
                 </div>

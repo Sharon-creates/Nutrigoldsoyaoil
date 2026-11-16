@@ -1,7 +1,7 @@
 import React from 'react';
 import { useApp } from '../context/AppContext';
 import { PRODUCTS } from '../data/products';
-import { X, Clock, ChefHat, Check, ShoppingBag, Sparkles, Globe, Award } from 'lucide-react';
+import { X, Clock, ChefHat, Check, ShoppingBag, Globe, Award } from 'lucide-react';
 
 export default function RecipeModal() {
   const { selectedRecipe, setSelectedRecipe, addToCart, formatCurrency } = useApp();
@@ -161,7 +161,7 @@ export default function RecipeModal() {
         {/* Modal Footer */}
         <div className="p-4 sm:p-6 bg-white border-t border-border flex flex-col sm:flex-row items-center justify-between gap-3">
           <p className="text-xs text-warm flex items-center gap-1 text-center sm:text-left">
-            <Sparkles className="w-4 h-4 text-gold flex-shrink-0" /> Cooked best with Nutrigold 100% Pure Soya Oil
+            Cooked best with Nutrigold 100% Pure Cooking Oil
           </p>
           <div className="flex items-center gap-2 w-full sm:w-auto">
             <button

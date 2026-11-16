@@ -4,29 +4,28 @@ import { PRODUCTS } from '../data/products';
 import { RECIPES } from '../data/recipes';
 import ProductCard from '../components/ProductCard';
 import ProductBottle from '../components/ProductBottle';
-import { ArrowRight, ChefHat, Sparkles } from 'lucide-react';
+import { ArrowRight, ChefHat } from 'lucide-react';
 
 export default function HomePage() {
   const { navigate, addToCart, setSelectedRecipe } = useApp();
 
   return (
     <div className="min-h-screen bg-cream">
-      
+
       {/* 1. HERO SECTION */}
       <section className="relative min-h-screen pt-24 pb-16 flex flex-col justify-between overflow-hidden bg-gradient-to-b from-[#FFFBF3] via-[#FFF3D0]/60 to-[#FFFBF3]">
-        
+
         {/* Radial Glow */}
         <div className="absolute top-1/4 left-1/2 -translate-x-1/2 w-[600px] h-[600px] bg-gold/15 rounded-full blur-3xl pointer-events-none" />
 
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 w-full">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-            
+
             {/* Left Copy */}
             <div className="space-y-6 text-center lg:text-left">
-              
+
               <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-ivory border border-border text-amber font-display font-semibold text-xs uppercase tracking-widest shadow-sm">
-                <Sparkles className="w-4 h-4 text-gold-dark" />
-                <span>100% Pure Soya Cooking Oil</span>
+                <span>100% Pure Cooking Oil</span>
               </div>
 
               <h1 className="font-display font-extrabold text-5xl sm:text-6xl md:text-7xl text-charcoal tracking-tight leading-[1.05]">
@@ -35,7 +34,7 @@ export default function HomePage() {
               </h1>
 
               <p className="text-warm text-lg max-w-xl mx-auto lg:mx-0 leading-relaxed">
-                Cold-pressed soya oil, crafted for everyday cooking. High smoke point, zero cholesterol, and rich in Vitamin E — bringing out the best in every meal.
+                Cold-pressed cooking oil, crafted for everyday cooking. High smoke point, zero cholesterol, and rich in Vitamin E bringing out the best in every meal.
               </p>
 
               {/* Action Buttons */}
@@ -59,7 +58,7 @@ export default function HomePage() {
 
               {/* Feature Pills */}
               <div className="flex flex-wrap items-center justify-center lg:justify-start gap-2 pt-4">
-                {['✨ Pure Soya', '🔥 High Smoke Point', '💚 Heart Healthy'].map((pill, i) => (
+                {['100% Pure', '🔥 High Smoke Point', '💚 Heart Healthy'].map((pill, i) => (
                   <span key={i} className="px-3 py-1 rounded-full bg-white/80 border border-border text-xs font-display font-semibold text-charcoal/80">
                     {pill}
                   </span>
@@ -70,7 +69,7 @@ export default function HomePage() {
 
             {/* Right Hero Bottles Visual Composition */}
             <div className="relative flex items-center justify-center h-[480px] md:h-[560px]">
-              
+
               {/* Radial Golden Aura */}
               <div
                 className="absolute rounded-full pointer-events-none"
@@ -95,7 +94,7 @@ export default function HomePage() {
               {/* Centerpiece Floating 5L Jerry Can */}
               <div className="relative z-10 animate-float-slow group cursor-pointer" onClick={() => navigate('products', '5l')}>
                 <ProductBottle size="5l" className="drop-shadow-2xl group-hover:scale-105 transition-transform" style={{ height: 320 }} />
-                
+
                 {/* Ripple Effect Ring */}
                 <div
                   className="absolute inset-0 rounded-full pointer-events-none"
@@ -112,21 +111,21 @@ export default function HomePage() {
                 <div className="relative w-14 h-18 flex items-center justify-center filter drop-shadow-lg">
                   {/* Glowing background aura */}
                   <div className="absolute inset-0 bg-gold/30 rounded-full blur-md animate-pulse" />
-                  
+
                   <svg viewBox="0 0 100 120" className="w-full h-full transform hover:scale-110 transition-transform duration-500">
                     {/* Golden Liquid Drop Body */}
                     <path
                       d="M50 5 C50 5 15 55 15 75 C15 94.33 30.67 110 50 110 C69.33 110 85 94.33 85 75 C85 55 50 5 50 5 Z"
                       fill="url(#heroOilDropGrad)"
                     />
-                    
+
                     {/* Inner Shimmer Reflection */}
                     <path
                       d="M44 18 C44 18 24 58 24 73 C24 84 31 92 41 94 C34 89 31 79 33 71 C36 59 44 18 44 18 Z"
                       fill="#FFF7E0"
                       opacity="0.8"
                     />
-                    
+
                     {/* Specular Highlight Dot */}
                     <circle cx="62" cy="78" r="4" fill="#FFFFFF" opacity="0.85" />
 
@@ -159,7 +158,7 @@ export default function HomePage() {
       {/* 2. OUR RANGE SECTION */}
       <section className="section-pad bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-12">
-          
+
           <div className="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
             <div>
               <div className="inline-block px-3 py-1 bg-ivory rounded-full text-xs font-display font-semibold text-amber mb-3 uppercase tracking-widest">
@@ -192,7 +191,7 @@ export default function HomePage() {
       {/* 3. THE NUTRIGOLD DIFFERENCE */}
       <section className="section-pad" style={{ background: 'linear-gradient(180deg, #FFFBF3 0%, #FFF3D0 100%)' }}>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          
+
           <div className="text-center mb-14 space-y-2">
             <div className="inline-block px-3 py-1 bg-ivory rounded-full text-xs font-display font-semibold text-amber uppercase tracking-widest">
               Why Choose Us
@@ -204,11 +203,11 @@ export default function HomePage() {
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {[
-              { icon: '✨', title: 'Pure & Refined', desc: 'Triple-refined soya oil for a clean, neutral taste that enhances every dish without overpowering it.' },
-              { icon: '🔥', title: 'High Smoke Point', desc: 'Perfect for deep frying, stir-frying, and everyday cooking — handles high heat without breaking down.' },
+              { icon: '💧', title: 'Pure & Refined', desc: 'Triple-refined cooking oil for a clean, neutral taste that enhances every dish without overpowering it.' },
+              { icon: '🔥', title: 'High Smoke Point', desc: 'Perfect for deep frying, stir-frying, and everyday cooking. Handles high heat without breaking down.' },
               { icon: '💚', title: 'Heart-Healthy', desc: 'Rich in polyunsaturated fats and Vitamin E. Zero cholesterol, naturally good for your family.' },
               { icon: '🏭', title: 'NAFDAC Approved', desc: 'Certified by Nigerian standards. Every batch tested for purity and quality before leaving our facility.' },
-              { icon: '📦', title: 'All Sizes Available', desc: 'From 1L for individuals to 25L for businesses — Nutrigold has the right size for every need.' },
+              { icon: '📦', title: 'All Sizes Available', desc: 'From 1L for individuals to 25L for businesses. Nutrigold has the right size for every need.' },
               { icon: '🇳🇬', title: 'Made in Nigeria', desc: 'Proudly produced in Nigeria. Supporting local agriculture and delivering freshness to your table.' }
             ].map((item, idx) => (
               <div key={idx} className="card-hover group p-6 bg-white rounded-2xl border border-border shadow-sm">
@@ -227,7 +226,7 @@ export default function HomePage() {
       {/* 4. RECIPES SHOWCASE */}
       <section className="section-pad bg-cream">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          
+
           <div className="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
             <div>
               <div className="inline-block px-3 py-1 bg-ivory rounded-full text-xs font-display font-semibold text-amber mb-3 uppercase tracking-widest">
