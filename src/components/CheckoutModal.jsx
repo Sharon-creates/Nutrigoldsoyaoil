@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { useApp } from '../context/AppContext';
 import { PRODUCTS } from '../data/products';
-import { X, MessageCircle, ArrowRight, ShieldCheck, CheckCircle2 } from 'lucide-react';
+import { X, MessageCircle, ShieldCheck, CheckCircle2 } from 'lucide-react';
 
 const WHATSAPP_NUMBER = '2348079248456';
 
@@ -133,11 +133,10 @@ Please send me the prices and total cost. Thank you.`;
 
               <button
                 type="submit"
-                className="w-full py-4 btn-primary text-base flex items-center justify-center gap-2 shadow-lg"
+                className="relative w-full py-4 px-12 btn-primary text-sm sm:text-base shadow-lg"
               >
-                <MessageCircle className="w-5 h-5" />
-                <span>Open WhatsApp & Request Prices</span>
-                <ArrowRight className="w-5 h-5" />
+                <MessageCircle className="w-5 h-5 absolute left-4 top-1/2 -translate-y-1/2" />
+                <span className="block w-full text-center whitespace-nowrap">Request Prices via WhatsApp</span>
               </button>
             </form>
           </div>
